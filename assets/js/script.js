@@ -1,45 +1,82 @@
+document.addEventListener("DOMContentLoaded", function () {
 
-"use strict";
+    // =================================
+    // DARK AND LIGHT THEME
+    // =================================
 
-// Mobile navigation
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+    const themeToggle = document.getElementById("theme-toggle");
+    const savedTheme = localStorage.getItem("portfolio-theme") || "dark";
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = navLinks.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-});
+    document.documentElement.setAttribute("data-theme", savedTheme);
 
-// Close mobile menu after clicking a link
-document.querySelectorAll(".nav-links a").forEach(link => {
-  link.addEventListener("click", () => {
-    navLinks.classList.remove("open");
-    menuToggle.setAttribute("aria-expanded", "false");
-  });
-});
+    function updateThemeButton() {
+        const currentTheme =
+            document.documentElement.getAttribute("data-theme");
 
-// Highlight active navigation section
-const sections = document.querySelectorAll("main section[id]");
-const navigationItems = document.querySelectorAll(".nav-links a");
-
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      navigationItems.forEach(link => {
-        link.classList.toggle(
-          "active",
-          link.getAttribute("href") === `#${entry.target.id}`
-        );
-      });
+        if (currentTheme === "dark") {
+            themeToggle.textContent = "☀️ Light";
+            themeToggle.setAttribute(
+                "aria-label",
+                "Switch to light mode"
+            );
+        } else {
+            themeToggle.textContent = "🌙 Dark";
+            themeToggle.setAttribute(
+                "aria-label",
+                "Switch to dark mode"
+            );
+        }
     }
-  });
-}, {
-  rootMargin: "-25% 0px -60% 0px"
+
+    updateThemeButton();
+
+    themeToggle.addEventListener("click", function () {
+        const currentTheme =
+            document.documentElement.getAttribute("data-theme");
+
+        const newTheme =
+            currentTheme === "dark" ? "light" : "dark";
+
+        document.documentElement.setAttribute("data-theme", newTheme);
+
+        localStorage.setItem("portfolio-theme", newTheme);
+
+        updateThemeButton();
+    });
+
+
+    // =================================
+    // MOBILE NAVIGATION
+    // =================================
+
+    const menuToggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    menuToggle.addEventListener("click", function () {
+        const isOpen = navLinks.classList.toggle("active");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.textContent = isOpen ? "✕" : "☰";
+    });
+
+    // Close menu after clicking a navigation link
+    navLinks.querySelectorAll("a").forEach(function (link) {
+        link.addEventListener("click", function () {
+            navLinks.classList.remove("active");
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.textContent = "☰";
+        });
+    });
+
+
+    // =================================
+    // AUTOMATIC COPYRIGHT YEAR
+    // =================================
+
+    const yearElement = document.getElementById("year");
+
+    if (yearElement) {
+        yearElement.textContent = new Date().getFullYear();
+    }
+
 });
-
-sections.forEach(section => observer.observe(section));
-
-// Dynamic copyright year
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
