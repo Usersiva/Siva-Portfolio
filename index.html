@@ -1,419 +1,447 @@
+
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal Portfolio</title>
-
-  <!--
-    - favicon
-  -->
-  <!--<link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">-->
-
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
-
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Siva Kona - Aspiring DevOps Engineer portfolio showcasing AWS, Linux, Git, Docker, Kubernetes and CI/CD projects.">
+    <title>Siva Kona | DevOps Engineer Portfolio</title>
+    <link rel="stylesheet" href="assets/css/style.css">
 </head>
-
 <body>
 
-  <!--
-    - #MAIN
-  -->
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Siva Kona</a>
 
-  <main>
+            <nav class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Journey</a>
+                <a href="#contact">Contact</a>
+            </nav>
 
-    <!--
-      - #SIDEBAR
-    -->
-
-    <aside class="sidebar" data-sidebar>
-
-      <div class="sidebar-info">
-
-        <figure class="avatar-box">
-          <img src="./assets/images/avatar-1.png" alt="Siva Durga Prasad" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h3 class="name" title="Siva Durga Prasad">Siva Durga Prasad Kona</h3>
-
-          <!--<p class="title">Web developer</p>-->
+            <div class="header-actions">
+                <button id="theme-toggle" class="theme-toggle" type="button"
+                        aria-label="Switch to light mode">
+                    ☀️ Light
+                </button>
+                <button class="menu-toggle" id="menu-toggle"
+                        type="button" aria-label="Toggle navigation"
+                        aria-expanded="false">
+                    ☰
+                </button>
+            </div>
         </div>
+    </header>
 
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
+    <main>
 
-          <ion-icon name="chevron-down"></ion-icon>
-        </button>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-content">
 
-      </div>
+                <div class="hero-text">
+                    <p class="eyebrow">HELLO, I'M</p>
+                    <h1>Siva Kona</h1>
+                    <h2>Aspiring <span>DevOps Engineer</span></h2>
 
-      <div class="sidebar-info_more">
+                    <p class="hero-description">
+                        Computer Science postgraduate building practical skills
+                        in cloud infrastructure, automation, CI/CD and
+                        container technologies. Passionate about learning,
+                        solving problems and building reliable deployment workflows.
+                    </p>
 
-        <div class="separator"></div>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Projects
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            Contact Me
+                        </a>
+                    </div>
 
-        <ul class="contacts-list">
+                    <div class="social-links">
+                        <a href="https://github.com/Usersiva"
+                           target="_blank" rel="noopener noreferrer">GitHub</a>
 
-          <li class="contact-item">
+                        <a href="https://www.linkedin.com/in/siva-durga-prasad-kona-26a1a2175/"
+                           target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    </div>
+                </div>
 
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
+                <div class="terminal-card">
+                    <div class="terminal-header">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <p>devops@portfolio:~</p>
+                    </div>
+
+                    <div class="terminal-body">
+                        <p><span class="terminal-green">$</span> whoami</p>
+                        <p class="terminal-output">Siva Kona</p>
+
+                        <p><span class="terminal-green">$</span> role</p>
+                        <p class="terminal-output">Aspiring DevOps Engineer</p>
+
+                        <p><span class="terminal-green">$</span> skills</p>
+                        <p class="terminal-output">
+                            Linux | AWS | Git | Docker | Kubernetes
+                        </p>
+
+                        <p><span class="terminal-green">$</span> focus</p>
+                        <p class="terminal-output">
+                            Cloud | Automation | CI/CD
+                        </p>
+
+                        <p><span class="terminal-green">$</span> status</p>
+                        <p class="terminal-success">
+                            Learning and building...
+                        </p>
+                    </div>
+                </div>
+
             </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
-
-              <a href="konasiva711@gmail.com" class="contact-link">Konasiva711@gmail.com</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+12133522795" class="contact-link">+91 6301642772</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="2001-02-20">Feb 20, 2001</time>
-            </div>
-
-          </li>
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="http://linkedin.com/in/siva-durga-prasad-kona-26a1a2175" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
-            </a>
-          </li>
-
-
-          <li class="social-item">
-            <a href="https://www.instagram.com/username_siva_/" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <a href="https://github.com/Usersiva/Siva-Portfolio/blob/master/assets/Siva_Durga_Prasad_Kona_Resume7.pdf" class="navbar-link" data-nav-link>Resume</a>
-          </li>
-
-          
-
-          
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            To become a successful expert in the field of Information Technology by channelizing my technical
-            knowledge and skills to ensure personal and professional growth and to contribute to the prosperity of the
-            organization.
-          </p>
-
-        
         </section>
 
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2 class="section-title">About Me</h2>
 
-        <!--
-          - Project
-        -->
+                <div class="about-content">
+                    <p>
+                        I am a Computer Science postgraduate with professional
+                        experience at Cyient and an interest in DevOps and
+                        Cloud Engineering.
+                    </p>
 
-        <section class="service">
+                    <p>
+                        I am developing hands-on knowledge of Linux, AWS,
+                        Git, Docker, Kubernetes and CI/CD tools through
+                        structured learning and practical projects.
+                    </p>
 
-          <h3 class="h3 service-title">Project</h3>
+                    <p>
+                        I enjoy understanding how applications are built,
+                        automated, deployed and maintained. My goal is to
+                        grow into a DevOps Engineer by continuously learning
+                        and applying these technologies.
+                    </p>
+                </div>
+            </div>
+        </section>
 
-          <ul class="service-list">
+        <!-- Skills Section -->
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <p class="eyebrow">MY TECHNICAL TOOLKIT</p>
+                <h2 class="section-title">Technical Skills</h2>
 
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <a href="https://github.com/Usersiva/Road-Damage-Detection-using-Yolov7-by-Siva" class="h4 service-item-title">Road Damage Detection Using Yolo v7</a>
-
-
-                <p class="service-item-text">
-                  The most modern and high-quality design made at a professional level.
+                <p class="section-subtitle">
+                    Technologies I am learning and practising through hands-on work.
                 </p>
-              </div>
 
-            </li>
+                <div class="skills-grid">
 
-          </ul>
+                    <article class="skill-card">
+                        <div class="skill-icon">🐧</div>
+                        <h3>Linux</h3>
+                        <p>
+                            Linux commands, file management, users, groups,
+                            permissions and process management.
+                        </p>
+                    </article>
 
-        </section>
+                    <article class="skill-card">
+                        <div class="skill-icon">☁️</div>
+                        <h3>AWS</h3>
+                        <p>
+                            EC2, IAM, VPC, S3, Security Groups,
+                            Auto Scaling and CloudWatch fundamentals.
+                        </p>
+                    </article>
 
+                    <article class="skill-card">
+                        <div class="skill-icon">🔀</div>
+                        <h3>Git & GitHub</h3>
+                        <p>
+                            Version control, branches, merge, rebase,
+                            stash, pull requests and remote repositories.
+                        </p>
+                    </article>
 
-       
+                    <article class="skill-card">
+                        <div class="skill-icon">🐳</div>
+                        <h3>Docker</h3>
+                        <p>
+                            Containerisation concepts, images,
+                            containers and basic Docker workflows.
+                        </p>
+                    </article>
 
-        <section class="timeline">
+                    <article class="skill-card">
+                        <div class="skill-icon">☸️</div>
+                        <h3>Kubernetes</h3>
+                        <p>
+                            Container orchestration concepts and
+                            Kubernetes fundamentals.
+                        </p>
+                    </article>
 
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
+                    <article class="skill-card">
+                        <div class="skill-icon">⚙️</div>
+                        <h3>Jenkins & CI/CD</h3>
+                        <p>
+                            Jenkins jobs, GitHub webhooks, automated builds
+                            and deployment pipeline practice.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">📦</div>
+                        <h3>Maven & Nexus</h3>
+                        <p>
+                            Maven project builds and artifact
+[O                            repository management practice.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">🚀</div>
+                        <h3>Tomcat</h3>
+                        <p>
+                            Java web application hosting and
+                            WAR deployment practice.
+                        </p>
+                    </article>
+
+                </div>
             </div>
-
-            <h3 class="h3">Education</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">M.sc (Computer Science)</h4>
-
-              <span>2021 — 2023</span>
-
-              <p class="timeline-text">
-                Andhra University College of Engineering , Visakhapatnam 
-                <br>cgpa : 7.1
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">B.Sc (M.S.cs)</h4>
-
-              <span>2018 — 2021</span>
-
-              <p class="timeline-text">
-                Pithapur Raja's Govt Degree College ,  Kakinada <br> cgpa : 7.4
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Intermediate</h4>
-
-              <span>2016 — 2018</span>
-
-              <p class="timeline-text">
-                C.V.Raman jr College , kirlampudi
-                <br>cgpa : 8.5
-              </p>
-
-            </li>
-
-          </ol>
-
         </section>
 
-        <section class="skill">
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <p class="eyebrow">WHAT I'VE BUILT</p>
+                <h2 class="section-title">Featured Projects</h2>
 
-          <h3 class="h3 skills-title">My skills</h3>
+                <p class="section-subtitle">
+                    Practical projects and exercises that demonstrate my learning.
+                </p>
 
-          <ul class="skills-list content-card">
+                <div class="projects-grid">
 
-            <li class="skills-item">
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-label">CI/CD PROJECT</span>
+                            <span class="project-symbol">↗</span>
+                        </div>
 
-              <div class="title-wrapper">
-                <h5 class="h5">Html,Css</h5>
-                <data value="80">80%</data>
-              </div>
+                        <h3>TVS Battala Shop</h3>
 
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
+                        <p>
+                            Practised an automated Java web application
+                            build and deployment workflow using Jenkins,
+                            Maven, Nexus Repository and Apache Tomcat.
+                        </p>
 
-            </li>
+                        <div class="tech-tags">
+                            <span>Jenkins</span>
+                            <span>Maven</span>
+                            <span>Nexus</span>
+                            <span>Tomcat</span>
+                        </div>
 
-            <li class="skills-item">
+                        <a class="project-link"
+                           href="https://github.com/Usersiva/java_mini_project"
+                           target="_blank" rel="noopener noreferrer">
+                            View Repository →
+                        </a>
+                    </article>
 
-              <div class="title-wrapper">
-                <h5 class="h5">Python</h5>
-                <data value="70">70%</data>
-              </div>
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-label">GIT PRACTICE</span>
+                            <span class="project-symbol">↗</span>
+                        </div>
 
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
+                        <h3>Company Web Application</h3>
 
-            </li>
+                        <p>
+                            Practised Git and GitHub collaboration workflows
+                            including feature branches, pull requests,
+                            merge conflict resolution, stash and rebase.
+                        </p>
 
-            <li class="skills-item">
+                        <div class="tech-tags">
+                            <span>Git</span>
+                            <span>GitHub</span>
+                            <span>Branching</span>
+                            <span>Rebase</span>
+                        </div>
 
-              <div class="title-wrapper">
-                <h5 class="h5">Core java</h5>
-                <data value="90">90%</data>
-              </div>
+                        <a class="project-link"
+                           href="https://github.com/Usersiva/company-webapp"
+                           target="_blank" rel="noopener noreferrer">
+                            View Repository →
+                        </a>
+                    </article>
 
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
+                    <article class="project-card">
+                        <div class="project-top">
+                            <span class="project-label">MACHINE LEARNING</span>
+                            <span class="project-symbol">↗</span>
+                        </div>
 
-            </li>
+                        <h3>Road Damage Detection</h3>
 
-            <li class="skills-item">
+                        <p>
+                            A computer vision project using the YOLOv7
+                            object detection approach to identify road
+                            damage from images.
+                        </p>
 
-              <div class="title-wrapper">
-                <h5 class="h5">java Script</h5>
-                <data value="50">50%</data>
-              </div>
+                        <div class="tech-tags">
+                            <span>Python</span>
+                            <span>YOLOv7</span>
+                            <span>Computer Vision</span>
+                        </div>
 
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
-              </div>
+                        <a class="project-link"
+                           href="https://github.com/Usersiva/Road-Damage-Detection-using-Yolov7-by-Siva"
+                           target="_blank" rel="noopener noreferrer">
+                            View Repository →
+                        </a>
+                    </article>
 
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+                </div>
             </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
-
-          </form>
-
         </section>
 
-      </article>
+        <!-- Experience and Education -->
+        <section id="experience" class="section section-alt">
+            <div class="container">
+                <p class="eyebrow">MY PROFESSIONAL JOURNEY</p>
+                <h2 class="section-title">Experience & Education</h2>
 
-    </div>
+                <div class="journey-list">
 
-  </main>
+                    <!-- Cyient Professional Experience -->
+                    <article class="journey-card">
+                        <span class="journey-type">
+                            PROFESSIONAL EXPERIENCE
+                        </span>
 
+                        <h3>Cyient</h3>
+                        <p class="company">Professional Experience</p>
+                        <p class="date">2024 – Present</p>
 
+                        <ul>
+                            <li>
+                                Contribute to technical project documentation
+                                and project deliverables.
+                            </li>
+                            <li>
+                                Support workflow optimization and
+                                process improvement activities.
+                            </li>
+                            <li>
+                                Use technical tools to support project
+                                execution and coordination.
+                            </li>
+                            <li>
+                                Apply analytical thinking and problem-solving
+                                to project requirements.
+                            </li>
+                            <li>
+                                Develop technical documentation and
+                                collaboration skills in a professional environment.
+                            </li>
+                        </ul>
+                    </article>
 
+                    <!-- DevOps Learning and Projects -->
+                    <!-- MSc -->
+                    <article class="journey-card">
+                        <span class="journey-type">EDUCATION</span>
 
+                        <h3>MSc – Computer Science</h3>
+                        <p class="company">
+                            Andhra University College of Engineering
+                        </p>
+                        <p class="date">2021 – 2023 | CGPA: 7.1</p>
+                    </article>
 
+                    <!-- BSc -->
+                    <article class="journey-card">
+                        <span class="journey-type">EDUCATION</span>
 
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
+                        <h3>
+                            BSc – Mathematics, Statistics & Computer Science
+                        </h3>
+                        <p class="company">
+                            Pithapur Raja's Government Degree College
+                        </p>
+                        <p class="date">2018 – 2021 | CGPA: 7.4</p>
+                    </article>
 
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container contact-container">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2 class="section-title">Get In Touch</h2>
+
+                <p class="contact-description">
+                    I am interested in DevOps and Cloud Engineering
+                    opportunities. Feel free to connect with me.
+                </p>
+
+                <div class="contact-links">
+                    <a href="mailto:konasiva711@gmail.com"
+                       class="btn btn-primary">
+                        Email Me
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/siva-durga-prasad-kona-26a1a2175/"
+                       target="_blank" rel="noopener noreferrer"
+                       class="btn btn-secondary">
+                        LinkedIn
+                    </a>
+
+                    <a href="https://github.com/Usersiva"
+                       target="_blank" rel="noopener noreferrer"
+                       class="btn btn-secondary">
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>
+                © <span id="year"></span> Siva Kona. All rights reserved.
+            </p>
+            <p>Built with curiosity and continuous learning.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
 
 </body>
-
 </html>
+
